@@ -52,7 +52,7 @@ class CustomCard extends StatelessWidget {
               descricao,
               style: TextStyle(
                 fontSize: 14,
-                color: Colors.white.withAlpha(204), // Branco com 80% de opacidade
+                color: Colors.white.withAlpha(204), 
               ),
             ),
             const SizedBox(height: 16),
